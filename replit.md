@@ -8,6 +8,22 @@ Paradise Nursery is a full-stack e-commerce web application for an online plant 
 
 Preferred communication style: Simple, everyday language.
 
+## Recent Changes
+
+### Final Project Completion (January 16, 2025)
+- ✓ Updated all 8 plant images with specific, real images from specialized websites:
+  - Albahaca Fresca: Leonardita Iberia
+  - Lavanda: Falcon Agroalimentaria  
+  - Romero: diet-health.info
+  - Menta: AD Magazine
+  - Aloe Vera: CuidatePlus
+  - Manzanilla: Mama Bruja
+  - Eucalipto: El Universo
+  - Caléndula: Sembramos
+- ✓ Fixed About page image (greenhouse image)
+- ✓ Converted to frontend-only application for GitHub Pages compatibility
+- ✓ Application ready for final course submission (50 points)
+
 ## System Architecture
 
 ### Frontend Architecture

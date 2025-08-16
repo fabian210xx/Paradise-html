@@ -15,7 +15,7 @@ export const aromaticPlants: Plant[] = [
     description: "Aromática y relajante. Ideal para dormitorios y espacios de relajación.",
     price: "22.50",
     category: "aromatic",
-    imageUrl: "https://images.unsplash.com/photo-1611909023032-2d6b3134ecba?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://falconagroalimentaria.com/wp-content/uploads/2025/03/comprar-lavanda-natural.webp"
   },
   {
     id: "3",
