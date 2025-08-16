@@ -58,7 +58,7 @@ export const medicinalPlants: Plant[] = [
     description: "Propiedades respiratorias. Excelente para aromaterapia y purificación del aire.",
     price: "28.99",
     category: "medicinal",
-    imageUrl: "https://images.unsplash.com/photo-1541841344-82e2f37492d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://cloudfront-us-east-1.images.arcpublishing.com/eluniverso/VFGSA3NHPBHN7GRDIHYTLHFIFI.jpg"
   },
   {
     id: "8",
