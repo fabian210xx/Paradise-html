@@ -7,7 +7,7 @@ export const aromaticPlants: Plant[] = [
     description: "Perfecta para cocinar y aromática. Fácil de cuidar en interiores.",
     price: "15.99",
     category: "aromatic",
-    imageUrl: "https://images.unsplash.com/photo-1618160702438-9b02ab6515c9?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://leonarditaiberia.com/wp-content/uploads/2021/01/Albahaca.jpg"
   },
   {
     id: "2",
