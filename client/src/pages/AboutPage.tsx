@@ -95,8 +95,8 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="order-2 md:order-1 text-center">
               <img 
-                src="https://images.unsplash.com/photo-1574943494944-ecb0cf2c1096?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
-                alt="Equipo Paradise Nursery" 
+                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" 
+                alt="Invernadero Paradise Nursery" 
                 className="rounded-lg shadow-lg w-full h-80 object-cover"
               />
             </div>
