@@ -9,6 +9,7 @@ import Navigation from "@/components/Navigation";
 import HomePage from "@/pages/HomePage";
 import ProductsPage from "@/pages/ProductsPage";
 import CartPage from "@/pages/CartPage";
+import AboutPage from "@/pages/AboutPage";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -19,6 +20,7 @@ function Router() {
         <Route path="/" component={HomePage} />
         <Route path="/products" component={ProductsPage} />
         <Route path="/cart" component={CartPage} />
+        <Route path="/about" component={AboutPage} />
         <Route component={NotFound} />
       </Switch>
       <Footer />

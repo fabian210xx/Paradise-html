@@ -23,7 +23,7 @@ export const aromaticPlants: Plant[] = [
     description: "Aromático y culinario. Excelente para la cocina y fácil de mantener.",
     price: "18.75",
     category: "aromatic",
-    imageUrl: "https://images.unsplash.com/photo-1508606572321-901ea443707f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://images.unsplash.com/photo-1572691697247-c0e2cd81fa41?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
   },
   {
     id: "4",
@@ -50,7 +50,7 @@ export const medicinalPlants: Plant[] = [
     description: "Calmante natural. Perfecta para tés relajantes y propiedades digestivas.",
     price: "16.50",
     category: "medicinal",
-    imageUrl: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://images.unsplash.com/photo-1635662464106-4b2abfdc5b48?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
   },
   {
     id: "7",
@@ -58,7 +58,7 @@ export const medicinalPlants: Plant[] = [
     description: "Propiedades respiratorias. Excelente para aromaterapia y purificación del aire.",
     price: "28.99",
     category: "medicinal",
-    imageUrl: "https://images.unsplash.com/photo-1616781140403-4b564e0c9b2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://images.unsplash.com/photo-1541841344-82e2f37492d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
   },
   {
     id: "8",

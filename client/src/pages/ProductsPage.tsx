@@ -76,36 +76,35 @@ export default function ProductsPage() {
             </button>
           </div>
 
-          {/* All Plants or Filtered */}
-          {(selectedCategory === "all" || selectedCategory === "aromatic") && (
-            <div className="mb-16">
-              <h3 className="text-2xl font-bold text-forest mb-8 flex items-center">
-                <Leaf className="mr-3" />
-                Plantas Aromáticas
-              </h3>
-              
-              <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-                {aromaticPlants.map((plant) => (
-                  <ProductCard key={plant.id} plant={plant} />
-                ))}
+          {/* Show sections only when "all" is selected */}
+          {selectedCategory === "all" && (
+            <>
+              <div className="mb-16">
+                <h3 className="text-2xl font-bold text-forest mb-8 flex items-center">
+                  <Leaf className="mr-3" />
+                  Plantas Aromáticas
+                </h3>
+                
+                <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                  {aromaticPlants.map((plant) => (
+                    <ProductCard key={plant.id} plant={plant} />
+                  ))}
+                </div>
               </div>
-            </div>
-          )}
 
-          {/* Medicinal Plants Section */}
-          {(selectedCategory === "all" || selectedCategory === "medicinal") && (
-            <div className="mb-16">
-              <h3 className="text-2xl font-bold text-forest mb-8 flex items-center">
-                <Plus className="mr-3" />
-                Plantas Medicinales
-              </h3>
-              
-              <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-                {medicinalPlants.map((plant) => (
-                  <ProductCard key={plant.id} plant={plant} />
-                ))}
+              <div className="mb-16">
+                <h3 className="text-2xl font-bold text-forest mb-8 flex items-center">
+                  <Plus className="mr-3" />
+                  Plantas Medicinales
+                </h3>
+                
+                <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                  {medicinalPlants.map((plant) => (
+                    <ProductCard key={plant.id} plant={plant} />
+                  ))}
+                </div>
               </div>
-            </div>
+            </>
           )}
 
           {/* Filtered Results */}

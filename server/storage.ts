@@ -78,7 +78,7 @@ export class MemStorage implements IStorage {
         description: "Calmante natural. Perfecta para tés relajantes y propiedades digestivas.",
         price: "16.50",
         category: "medicinal",
-        imageUrl: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+        imageUrl: "https://images.unsplash.com/photo-1635662464106-4b2abfdc5b48?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
       },
       {
         id: "7",
