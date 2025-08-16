@@ -31,7 +31,7 @@ export const aromaticPlants: Plant[] = [
     description: "Refrescante y aromática. Perfecta para tés e infusiones caseras.",
     price: "12.99",
     category: "aromatic",
-    imageUrl: "https://images.unsplash.com/photo-1628556270448-4d4e4148e1b1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://media.admagazine.com/photos/618a61cc51ab72df0a764124/master/pass/83664.jpg"
   },
 ];
 
