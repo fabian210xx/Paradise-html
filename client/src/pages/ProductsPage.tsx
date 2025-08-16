@@ -1,18 +1,12 @@
 import { useState } from "react";
-import { useQuery } from "@tanstack/react-query";
 import { Leaf, Plus } from "lucide-react";
 import ProductCard from "@/components/ProductCard";
-import type { Plant } from "@shared/schema";
+import { aromaticPlants, medicinalPlants } from "@/data/plants";
 
 export default function ProductsPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
 
-  const { data: plants = [], isLoading } = useQuery<Plant[]>({
-    queryKey: ["/api/plants"],
-  });
-
-  const aromaticPlants = plants.filter(plant => plant.category === "aromatic");
-  const medicinalPlants = plants.filter(plant => plant.category === "medicinal");
+  const plants = [...aromaticPlants, ...medicinalPlants];
 
   const getFilteredPlants = () => {
     switch (selectedCategory) {
@@ -25,13 +19,7 @@ export default function ProductsPage() {
     }
   };
 
-  if (isLoading) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="animate-spin rounded-full h-32 w-32 border-b-2 border-forest"></div>
-      </div>
-    );
-  }
+
 
   return (
     <div id="products-page">
