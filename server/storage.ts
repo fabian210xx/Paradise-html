@@ -153,13 +153,18 @@ export class MemStorage implements IStorage {
     
     if (existingItem) {
       // Update quantity
-      existingItem.quantity += insertItem.quantity;
+      existingItem.quantity += insertItem.quantity || 1;
       this.cartItems.set(existingItem.id, existingItem);
       return existingItem;
     } else {
       // Add new item
       const id = randomUUID();
-      const item: CartItem = { ...insertItem, id };
+      const item: CartItem = { 
+        id,
+        plantId: insertItem.plantId,
+        quantity: insertItem.quantity || 1,
+        userId: insertItem.userId || null
+      };
       this.cartItems.set(id, item);
       return item;
     }
