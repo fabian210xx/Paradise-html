@@ -70,7 +70,7 @@ export class MemStorage implements IStorage {
         description: "Planta medicinal versátil. Ideal para cuidado de la piel y cicatrización.",
         price: "25.00",
         category: "medicinal",
-        imageUrl: "https://images.unsplash.com/photo-1509423350716-97f2360af686?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+        imageUrl: "https://cuidateplus.marca.com/sites/default/files/cms/2024-04/aloe-vera.jpg"
       },
       {
         id: "6",
