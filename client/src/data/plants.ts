@@ -66,6 +66,6 @@ export const medicinalPlants: Plant[] = [
     description: "Antiséptica y curativa. Ideal para cuidado natural de la piel.",
     price: "19.75",
     category: "medicinal",
-    imageUrl: "https://images.unsplash.com/photo-1567540045039-3c0030d13e81?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://sembramos.com.co/wp-content/uploads/2022/12/calendula-planta-pixabay-1200x800.jpg"
   }
 ];
