@@ -23,7 +23,7 @@ export const aromaticPlants: Plant[] = [
     description: "Aromático y culinario. Excelente para la cocina y fácil de mantener.",
     price: "18.75",
     category: "aromatic",
-    imageUrl: "https://images.unsplash.com/photo-1572691697247-c0e2cd81fa41?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://www.diet-health.info/images/recipes/700/1280px-rosemary-7560.jpg"
   },
   {
     id: "4",
