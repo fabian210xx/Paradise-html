@@ -23,7 +23,7 @@ export const aromaticPlants: Plant[] = [
     description: "Aromático y culinario. Excelente para la cocina y fácil de mantener.",
     price: "18.75",
     category: "aromatic",
-    imageUrl: "https://images.unsplash.com/photo-1596040827879-b0c4b8c06b64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://images.unsplash.com/photo-1508606572321-901ea443707f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
   },
   {
     id: "4",
@@ -42,7 +42,7 @@ export const medicinalPlants: Plant[] = [
     description: "Planta medicinal versátil. Ideal para cuidado de la piel y cicatrización.",
     price: "25.00",
     category: "medicinal",
-    imageUrl: "https://images.unsplash.com/photo-1509423350716-97f2360af686?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://images.unsplash.com/photo-1596040827879-b0c4b8c06b64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
   },
   {
     id: "6",
@@ -58,7 +58,7 @@ export const medicinalPlants: Plant[] = [
     description: "Propiedades respiratorias. Excelente para aromaterapia y purificación del aire.",
     price: "28.99",
     category: "medicinal",
-    imageUrl: "https://images.unsplash.com/photo-1592595896551-12b371d546d5?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://images.unsplash.com/photo-1616781140403-4b564e0c9b2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
   },
   {
     id: "8",
