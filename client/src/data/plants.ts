@@ -50,7 +50,7 @@ export const medicinalPlants: Plant[] = [
     description: "Calmante natural. Perfecta para tés relajantes y propiedades digestivas.",
     price: "16.50",
     category: "medicinal",
-    imageUrl: "https://images.unsplash.com/photo-1635662464106-4b2abfdc5b48?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+    imageUrl: "https://mamabruja.com/wp-content/uploads/2024/03/ioana-cristiana-Mv9J_UThISA-unsplash-2-scaled.jpg"
   },
   {
     id: "7",
